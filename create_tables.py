@@ -35,7 +35,7 @@ print("Tables created successfully!")
 
 
 
-
+#   This is the MYSQL WORKBENcH CODE
 # create database project;
 # use project;
 # show tables;
